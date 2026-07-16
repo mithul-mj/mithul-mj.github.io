@@ -1,97 +1,60 @@
-# 💼 Personal Portfolio
+# 💼 Mithul MJ - Personal Portfolio
 
-Welcome to my **Portfolio Website** — a showcase of my projects, skills, and journey as a software developer.  
-I’m a **Computer Software Engineering diploma holder** from **MTI, Thrissur**, currently expanding my skills through the **MERN Stack** course at **Brototype**.
+Welcome to my **Portfolio Website** — a showcase of my projects, skills, and journey as a Full Stack Developer.  
+I am a **Full Stack Developer specializing in the MERN stack**, driven by a passion for clean, efficient code and building robust, production-ready backend architectures.
 
 ---
 
 ## 👨‍💻 About Me
 
-I’m passionate about **building dynamic and interactive web applications**.  
-With hands-on experience in **Web Development** using **PHP** and **MySQL**, and a growing interest in **Machine Learning**, I’m always eager to explore new technologies and improve my technical skills.
+I specialize in **architecting high-performance, distributed backend systems** and building dynamic, scalable web applications. With hands-on experience in the **MERN Stack**, I excel in solving complex enterprise-level challenges using advanced patterns like **Redis concurrency control**, **BullMQ background job queuing**, and **Hybrid Search RAG architectures**. 
 
-I believe in **continuous learning**, **clean code**, and **practical project-based development**.
-
----
-
-## 🚀 What I’m Learning
-
-- **MERN Stack (MongoDB, Express.js, React, Node.js)**  
-- **API Development & Integration**  
-- **Frontend Styling** with Tailwind CSS & Bootstrap  
-- **Version Control** using Git & GitHub  
+I believe in **continuous learning**, **clean code**, and **performance-first system design**.
 
 ---
 
 ## 🧰 Tech Stack
 
-- **Languages:** JavaScript, Python, PHP, C  
-- **Frontend:** HTML, CSS, React, Bootstrap, Tailwind CSS  
-- **Backend:** Node.js, Express.js, PHP  
-- **Database:** MySQL, MongoDB  
-- **Tools:** Git, VS Code, Postman  
+- **Languages:** JavaScript, Python, Java, C, PHP
+- **Frontend:** React.js, Vite, Redux Toolkit, React Query, React Router, Tailwind CSS, HTML5, CSS3
+- **Backend:** Node.js, Express.js, REST APIs, Socket.io, JWT, BullMQ, RAG
+- **Databases:** MongoDB, Redis, Qdrant (Vector DB), MySQL
+- **Cloud & DevOps:** Docker, AWS EC2, NGINX, Vercel
+- **Tools:** Git, GitHub, VS Code, Postman, Cloudinary, Razorpay
 
 ---
 
 ## 📁 Featured Projects
 
-### 📝 To-Do App (React + Vite)
-A task management app with features to add, edit, delete, and mark tasks as complete.  
-Includes **deadline tracking** and **overdue notifications** for better productivity.  
-🧩 *Tech:* React, Vite, Sonner, UUID, Font Awesome  
+### 🍽️ Restaurento (Full-Stack MERN + RAG)
+A highly scalable, full-stack restaurant reservation and management platform built to handle high concurrency.
+- **Concurrency Control:** Implemented temporary Seat Locking with Redis and TTL to prevent double-booking.
+- **Hybrid Search RAG:** Built an AI assistant using Qdrant (semantic) and Minisearch (BM25) fused with Gemini LLM.
+- **Background Queuing:** Integrated BullMQ and Redis for non-blocking email dispatch and booking expirations.
+- **Deployment:** Containerized with Docker and deployed on AWS EC2 using NGINX as a reverse proxy.
+- *Tech:* React, Redux Toolkit, Tailwind CSS, React Query, Node.js, Express.js, MongoDB, Redis, Qdrant, BullMQ, Docker, AWS EC2, NGINX.
 
----
-
-### 📞 Contact Manager App (Android)
-An offline Android app to manage contacts with full **CRUD functionality**, **alphabetical sorting**, and **search by name or number**.  
-🧩 *Tech:* Java, SQLite, Android Studio  
-
----
-
-### 📰 Paper Grid Clone (Web)
-A responsive website clone of **Paper Grid**, built to practice **Bootstrap’s grid system** and **modern UI design**.  
-🧩 *Tech:* HTML, CSS, Bootstrap  
-
----
-
-### 📚 Library Management System (PHP + MySQL)
-A complete **Library Management Web Application** for managing books, students, and issued records.  
-Includes features like **book issue/return**, **search**, **admin panel**, and **record tracking**.  
-🧩 *Tech:* PHP, MySQL, HTML, CSS, Bootstrap  
-
----
-
-### 🌿 Plant Disease Detection (Django + TensorFlow)
-An AI-powered project that identifies **plant leaf diseases** using image classification and provides **prevention suggestions**.  
-🧩 *Tech:* Django, TensorFlow, ReportLab, HTML, CSS  
+*(Note: Other projects such as my React To-Do App, Android Contact Manager, and PHP Library Management System are also showcased in my GitHub repositories as part of my learning journey).*
 
 ---
 
 ## 🧠 Interests
 
-- 🌐 Full-Stack Web Development  
-- 🤖 Machine Learning  
-- ⚙️ API Design & Integration  
-- 🎨 UI/UX & Responsive Web Design  
+- 🌐 Full-Stack Web Development & System Architecture
+- ☁️ Cloud Infrastructure & Containerization
+- ⚙️ Scalable API Design & Background Queuing
+- 🤖 Applied AI & Retrieval-Augmented Generation (RAG)
 
 ---
 
 ## 📫 Connect With Me
 
-- 💻 **GitHub:** [github.com/your-username](https://github.com/your-username)  
-- 💼 **LinkedIn:** [linkedin.com/in/your-link](https://linkedin.com/in/your-link)  
-- 📧 **Email:** your-email@example.com  
+- 💻 **GitHub:** [github.com/mithul-mj](https://github.com/mithul-mj)  
+- 💼 **LinkedIn:** [linkedin.com/in/mithul-mj](https://www.linkedin.com/in/mithul-mj/)  
+- 📧 **Email:** mithulmj2004@gmail.com  
 
 ---
 
 ## 🏁 Future Goals
 
-To become a **skilled full-stack developer**, capable of building efficient, scalable web applications and contributing to impactful tech solutions.
-
----
-
-## 📄 License
-
-This portfolio is open source and available under the [MIT License](LICENSE).
-
----
+To continue engineering resilient, highly concurrent software systems, mastering scalable cloud infrastructure, and contributing to impactful tech solutions at scale.
