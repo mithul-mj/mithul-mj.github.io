@@ -1,1536 +1,684 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="google-site-verification" content="B6z1rDwv4zolxGF2vwwlW3k_vpub4ryp5ZPtU2XigdQ" />
-    <link rel="shortcut icon" type="image/x-icon" href="image1/logo.svg">
-    <title>Mithul MJ | Full Stack Developer & MERN Specialist</title>
-    <meta name="description"
-        content="Portfolio of Mithul MJ, a Full Stack Developer specializing in MERN stack, JWT authentication, and UI/UX design. View my projects like Restaurento and Stock Pilot.">
-    <!-- Bootstrap min css -->
-    <link rel="stylesheet" href="assets/css/vendor/fontawesome.css">
-    <link rel="stylesheet" href="assets/css/plugins/swiper.css">
-    <link rel="stylesheet" href="assets/css/plugins/odometer.css">
-    <link rel="stylesheet" href="assets/css/vendor/animate.min.css">
-    <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css">
-    <!-- custom css -->
-    <link rel="stylesheet" href="assets/css/style.css">
-    <script src="https://www.google.com/recaptcha/api.js"></script>
-    <!-- email js -->
-    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
-    <script>
-        (function () {
-            emailjs.init("z36seaF9RYtbGUfBS"); // public key
-        })();
-    </script>
-</head>
-
-<body class="tmp-white-version">
-
-    <!-- tpm-header-area start -->
-    <header class="tmp-header-area-start header-one header--sticky header--transparent">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="header-content">
-                        <div class="logo">
-                            <a href="index.html" style="text-decoration: none;">
-                                <h2
-                                    style="margin: 0; font-size: 28px; font-weight: 800; color: var(--color-primary); letter-spacing: 1px;">
-                                    Mithul.</h2>
-                            </a>
-                        </div>
-                        <nav class="tmp-mainmenu-nav d-none d-xl-block">
-                            <ul class="tmp-mainmenu">
-                                <li class="has-dropdown">
-                                    <a href="#my-home">Home
-
-                                    </a>
-                                </li>
-                                <li>
-                                    <a href="#my-home">About</a>
-                                </li>
-                                <li class="has-dropdown">
-                                    <a href="#my-education">Education
-
-                                    </a>
-                                    <!-- <ul class="submenu">
-                                        <li><a href="service-white.html">Service</a></li>
-      
-                                    </ul> -->
-                                </li>
-                                <li class="has-dropdown">
-                                    <a href="#my-skill">Skills
-                                        <!-- <i class="fa-regular fa-chevron-down"></i> -->
-                                    </a>
-                                    <!-- <ul class="submenu">
-                                        <li><a href="blog-white.html">Blog Classic</a></li>
-                                        <li><a href="blog-details-white.html">Blog Details</a></li>
-                                    </ul> -->
-                                </li>
-                                <li class="has-dropdown">
-                                    <a href="#my-project">Project
-
-                                    </a>
-                                    <!-- <ul class="submenu">
-                                        <li><a href="project-white.html">Project</a></li>
-                                        <li><a href="project-details-white.html">Project Details</a></li>
-                                    </ul> -->
-                                </li>
-                                <li>
-                                    <a href="#my-contact">Contact</a>
-                                </li>
-                            </ul>
-
-                        </nav>
-                        <div class="tmp-header-right">
-                            <div class="social-share-wrapper d-none d-md-block">
-                                <div class="social-link">
-                                    <a href="https://www.instagram.com/mithul.mj/" target="_blank"><i
-                                            class="fa-brands fa-instagram"></i></a>
-                                    <a href="https://www.linkedin.com/in/mithul-mj/" target="_blank"><i
-                                            class="fa-brands fa-linkedin-in"></i></a>
-                                    <a href="https://github.com/mithul-mj" target="_blank"><i
-                                            class="fa-brands fa-github"></i></a>
-                                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-                                </div>
-                            </div>
-                            <div class="actions-area">
-                                <!-- neeeded -->
-                                <!-- <div class="tmp-side-collups-area d-block d-xl-none">
-                                    <button class="tmp-menu-bars humberger_menu_active"><i class="fa-regular fa-bars-staggered"></i></button>
-                                </div> -->
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
-    <!-- tpm-header-area end -->
-    <div class="d-none d-xl-block">
-        <div class="tmp-sidebar-area tmp_side_bar">
-            <div class="inner">
-                <div class="top-area">
-                    <a href="index.html" class="logo">
-                        <img class="logo-dark" src="assets/images/logo/white-logo-reeni.png"
-                            alt="Reeni - Personal Portfolio HTML Template for developers and freelancers">
-                        <img class="logo-white" src="assets/images/logo/logo-white.png"
-                            alt="Reeni - Personal Portfolio HTML Template for developers and freelancers">
-                    </a>
-                    <div class="close-icon-area">
-                        <button class="tmp-round-action-btn close_side_menu_active">
-                            <i class="fa-sharp fa-light fa-xmark"></i>
-                        </button>
-                    </div>
-                </div>
-                <div class="content-wrapper">
-                    <div class="image-area-feature">
-                        <a href="index.html">
-                            <img src="assets/images/logo/man.png" alt="personal-logo">
-                        </a>
-                    </div>
-                    <h5 class="title mt--30">Freelancer delivering exceptional Webflow, and Next.js solutions.</h5>
-                    <p class="disc">I am a skilled freelancer specializing in Webflow development, Figma design, and
-                        Next.js projects. I deliver creative, dynamic, and user-centric web solutions.
-                    </p>
-                    <div class="short-contact-area">
-                        <!-- single contact information -->
-                        <div class="single-contact">
-                            <i class="fa-solid fa-phone"></i>
-                            <div class="information tmp-link-animation">
-                                <span>Call Now</span>
-                                <a href="#" class="number">+92 (8800) - 98670</a>
-                            </div>
-                        </div>
-                        <!-- single contact information end -->
-
-                        <!-- single contact information -->
-                        <div class="single-contact">
-                            <i class="fa-solid fa-envelope"></i>
-                            <div class="information tmp-link-animation">
-                                <span>Mail Us</span>
-                                <a href="#" class="number">example@info.com</a>
-                            </div>
-                        </div>
-                        <!-- single contact information end -->
-
-                        <!-- single contact information -->
-                        <div class="single-contact">
-                            <i class="fa-solid fa-location-crosshairs"></i>
-                            <div class="information tmp-link-animation">
-                                <span>My Address</span>
-                                <span class="number">66 Broklyant, New York 3269</span>
-                            </div>
-                        </div>
-                        <!-- single contact information end -->
-                    </div>
-                    <!-- social area start -->
-                    <div class="social-wrapper mt--20">
-                        <span class="subtitle">find with me</span>
-                        <div class="social-link">
-                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                            <a href="https://www.linkedin.com/in/mithul-mj/"><i
-                                    class="fa-brands fa-linkedin-in"></i></a>
-                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
-                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-                        </div>
-                    </div>
-                    <!-- social area end -->
-                </div>
-            </div>
-        </div>
-        <a class="overlay_close_side_menu close_side_menu_active" href="javascript:void(0);"></a>
-    </div>
-
-    <div class="d-block d-xl-none">
-        <div class="tmp-popup-mobile-menu">
-            <div class="inner">
-                <div class="header-top">
-                    <div class="logo">
-                        <a href="index.html" class="logo-area">
-                            <img class="logo-dark" src="assets/images/logo/white-logo-reeni.png"
-                                alt="Reeni - Personal Portfolio HTML Template for developers and freelancers">
-                        </a>
-
-                    </div>
-                    <div class="close-menu">
-                        <button class="close-button tmp-round-action-btn">
-                            <i class="fa-sharp fa-light fa-xmark"></i>
-                        </button>
-                    </div>
-                </div>
-                <ul class="tmp-mainmenu">
-                    <li class="has-dropdown">
-                        <a href="#my-home">Home
-
-                        </a>
-
-                    </li>
-                    <li>
-                        <a href="#my-home">About</a>
-                    </li>
-                    <li class="has-dropdown">
-                        <a href="#my-education">Education
-
-                        </a>
-
-                    </li>
-                    <li class="has-dropdown">
-                        <a href="#">Blog
-
-                        </a>
-
-                    </li>
-                    <li class="has-dropdown">
-                        <a href="#">Project
-
-                        </a>
-
-                    </li>
-                    <li>
-                        <a href="contact-white.html">Contact</a>
-                    </li>
-                </ul>
-
-
-                <div class="social-wrapper mt--40">
-                    <span class="subtitle">find with me</span>
-                    <div class="social-link">
-                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                        <a href="https://www.linkedin.com/in/mithul-mj/"><i class="fa-brands fa-linkedin-in"></i></a>
-                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
-                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-                    </div>
-                </div>
-                <!-- social area end -->
-
-
-
-            </div>
-        </div>
-    </div>
-
-
-
-
-    <!-- tmp banner area start -->
-    <div class="tmp-banner-one-area" id="my-home">
-        <div class="container">
-            <div class="banner-one-main-wrapper">
-                <div class="row align-items-center">
-                    <div class="col-lg-6 order-lg-2">
-                        <div class="banner-right-content">
-                            <img class="tmp-scroll-trigger tmp-zoom-in animation-order-1" src="image1/final2.png"
-                                alt="Mithul MJ - Full Stack Developer Portrait">
-                            <h2 class="banner-big-text-1 up-down">WEB DEVELOPER</h2>
-                            <h2 class="banner-big-text-2 up-down-2">WEB DESIGNER</h2>
-                        </div>
-                    </div>
-                    <div class="col-lg-6 order-lg-1">
-                        <div class="inner">
-                            <span class="sub-title tmp-scroll-trigger tmp-fade-in animation-order-1">Hello</span>
-                            <h1 class="title tmp-scroll-trigger tmp-fade-in animation-order-2 mt--5">Mithul MJ | Full
-                                Stack Developer <br>
-                                <span class="header-caption">
-                                    <span class="cd-headline clip is-full-width">
-                                        <span class="cd-words-wrapper">
-                                            <b class="is-visible theme-gradient">Web Designer.</b>
-                                            <b class="is-hidden theme-gradient">Web Developer.</b>
-                                            <b class="is-hidden theme-gradient">UI/UX Designer.</b>
-                                            <b class="is-hidden theme-gradient">Freelancer.</b>
-
-                                        </span>
-                                    </span>
-                                </span>
-                            </h1>
-                            <p class="disc tmp-scroll-trigger tmp-fade-in animation-order-3"> Full Stack Developer
-                                specializing in the MERN stack, with expertise in building scalable, real-time web
-                                applications. Skilled in designing robust backend architectures, seamless API
-                                integrations, and dynamic user interfaces. </p>
-                            <div class="button-area-banner-one tmp-scroll-trigger tmp-fade-in animation-order-4">
-                                <a class="tmp-btn hover-icon-reverse radius-round" href="Mithul_MJ_Resume.pdf"
-                                    download="Mithul_MJ_Resume.pdf">
-                                    <span class="icon-reverse-wrapper">
-                                        <span class="btn-text">Download CV</span>
-                                        <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
-                                        <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
-                                    </span>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- tmp banner area end -->
-
-
-
-    <!-- Tpm Counter Area Start -->
-    <section class="counter-area tmp-section-gapTop">
-        <div class="container">
-            <div class="row g-5">
-                <div class="col-12 col-lg-6 col-xl-6 col-xxl-6">
-                    <div
-                        class="year-of-expariance-wrapper bg-blur-style-one tmp-scroll-trigger tmp-fade-in animation-order-1">
-                        <div class="year-expariance-wrap">
-                            <!-- <h2 class="year-number"><span class="counter">25 </span> </h2> -->
-                            <h2 class="counter year-number"><span class="odometer" data-count="01">00</span>
-                            </h2>
-                            <h3 class="year-title">Years Of <br> experience</h3>
-                        </div>
-                        <p class="year-para">I'm a Full Stack Developer specializing in the MERN stack, driven by a
-                            passion for clean, efficient code and building robust, production-ready backend
-                            architectures.
-                        </p>
-                    </div>
-                </div>
-                <div class="col-12 col-lg-6 col-xl-6 col-xxl-6">
-                    <div class="counter-area-right-content">
-                        <div class="row g-5">
-                            <div class="col-lg-6 col-sm-6 col-12">
-                                <div class="counter-card tmponhover tmp-scroll-trigger tmp-fade-in animation-order-1">
-                                    <h3 class="counter counter-title"><span class="odometer" data-count="5">00</span>+
-                                    </h3>
-                                    <p class="counter-para">Our Project Complete</p>
-                                </div>
-                            </div>
-                            <!-- <div class="col-lg-6 col-sm-6 col-12">
-                                <div class="counter-card tmponhover tmp-scroll-trigger tmp-fade-in animation-order-2">
-                                    <h3 class="counter counter-title"><span class="odometer" data-count="00">00</span>k+
-                                    </h3>
-                                    <p class="counter-para">Our Natural Products</p>
-                                </div>
-                            </div> -->
-                            <div class="col-lg-6 col-sm-6 col-12">
-                                <div class="counter-card tmponhover tmp-scroll-trigger tmp-fade-in animation-order-3">
-                                    <h3 class="counter counter-title"><span class="odometer" data-count="02">00</span>+
-                                    </h3>
-                                    <p class="counter-para">Clients Reviews</p>
-                                </div>
-                            </div>
-                            <div class="col-lg-6 col-sm-6 col-12">
-                                <div class="counter-card tmponhover tmp-scroll-trigger tmp-fade-in animation-order-4">
-                                    <h3 class="counter counter-title"><span class="odometer" data-count="5">00</span>+
-                                    </h3>
-                                    <p class="counter-para">our Satisfied Client</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- Tpm Counter Area End -->
-    <!-- tmp skill area start -->
-    <div class="tmp-skill-area tmp-section-gapTop">
-        <div class="container">
-            <div class="row g-5">
-                <div class="col-lg-6">
-                    <div class="progress-wrapper">
-                        <div class="content">
-                            <h2 class="custom-title mb--30 tmp-scroll-trigger tmp-fade-in animation-order-1"
-                                id="my-skill">
-                                Skills & Tools <span><img src="assets/images/custom-line/custom-line.png"
-                                        alt="custom-line"></span>
-                            </h2>
-
-                            <div class="tmp-scroll-trigger tmp-fade-in animation-order-2" style="margin-bottom: 40px;">
-                                <h4 style="font-size: 22px; font-weight: 700; margin-bottom: 10px;">Languages</h4>
-                                <p style="font-size: 18px; color: var(--color-body); line-height: 1.6;">JavaScript,
-                                    Python, Java, C, PHP</p>
-                            </div>
-
-                            <div class="tmp-scroll-trigger tmp-fade-in animation-order-3" style="margin-bottom: 40px;">
-                                <h4 style="font-size: 22px; font-weight: 700; margin-bottom: 10px;">Frontend</h4>
-                                <p style="font-size: 18px; color: var(--color-body); line-height: 1.6;">React.js, Vite,
-                                    Redux Toolkit, React Query, React Router, React Hook Form, Tailwind CSS, HTML5, CSS3
-                                </p>
-                            </div>
-
-                            <div class="tmp-scroll-trigger tmp-fade-in animation-order-4" style="margin-bottom: 40px;">
-                                <h4 style="font-size: 22px; font-weight: 700; margin-bottom: 10px;">Backend</h4>
-                                <p style="font-size: 18px; color: var(--color-body); line-height: 1.6;">Node.js,
-                                    Express.js, REST APIs, Socket.io, JWT, BullMQ, RAG</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <div class="progress-wrapper">
-                        <div class="content">
-                            <h2 class="custom-title mb--30 tmp-scroll-trigger tmp-fade-in animation-order-1">
-                                <!-- Placeholder to align columns --><span><img
-                                        src="assets/images/custom-line/custom-line.png" alt="custom-line"></span>
-                            </h2>
-                            <div class="tmp-scroll-trigger tmp-fade-in animation-order-1" style="margin-bottom: 40px;">
-                                <h4 style="font-size: 22px; font-weight: 700; margin-bottom: 10px;">Databases</h4>
-                                <p style="font-size: 18px; color: var(--color-body); line-height: 1.6;">MongoDB, Redis,
-                                    MySQL</p>
-                            </div>
-
-                            <div class="tmp-scroll-trigger tmp-fade-in animation-order-2" style="margin-bottom: 40px;">
-                                <h4 style="font-size: 22px; font-weight: 700; margin-bottom: 10px;">Cloud</h4>
-                                <p style="font-size: 18px; color: var(--color-body); line-height: 1.6;">Docker, AWS EC2,
-                                    NGINX, Vercel</p>
-                            </div>
-
-                            <div class="tmp-scroll-trigger tmp-fade-in animation-order-3" style="margin-bottom: 40px;">
-                                <h4 style="font-size: 22px; font-weight: 700; margin-bottom: 10px;">Tools</h4>
-                                <p style="font-size: 18px; color: var(--color-body); line-height: 1.6;">Git, GitHub, VS
-                                    Code, Postman, Cloudinary, Razorpay</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- tmp skill area end -->
-    <!-- Tpm Latest Service Area Start -->
-    <section class="latest-service-area tmp-section-gapTop">
-        <div class="container">
-            <div class="section-head mb--50">
-                <div class="section-sub-title center-title tmp-scroll-trigger tmp-fade-in animation-order-1">
-                    <span class="subtitle" id="my-project">Latest Projects</span>
-                </div>
-                <h2 class="title split-collab tmp-scroll-trigger tmp-fade-in animation-order-2">Inspiring The World One
-                    <br> Project
-                </h2>
-                <p class="description section-sm tmp-scroll-trigger tmp-fade-in animation-order-3"> As a developer, I
-                    provide practical solutions and technical support to help teams and businesses improve their
-                    performance, efficiency, and digital presence. </p>
-            </div>
-            <div class="row">
-                <div class="col-lg-6">
-                    <div class="service-card-v2 tmponhover tmp-scroll-trigger tmp-fade-in animation-order-1">
-                        <h2 class="service-card-num" style="margin-bottom: 15px;"><span>01.</span>Restaurento</h2>
-                        <p class="service-para"><strong>Highly Scalable, Full-Stack Restaurant Reservation
-                                Platform.</strong> Goes beyond standard CRUD architecture by implementing
-                            enterprise-level patterns like distributed caching, background job queues, and an AI-powered
-                            retrieval system. Built to handle high concurrency, ensuring a seamless user experience from
-                            browsing menus to securing real-time table reservations.</p>
-                        <p class="service-para" style="margin-top: 15px;"><strong>Standout Engineering
-                                Implementations:</strong><br>
-                            • <strong>Concurrency Control (Redis):</strong> Implemented a temporary Seat Locking
-                            mechanism with TTL to prevent double-booking. If checkout is abandoned, the Redis key
-                            automatically expires, releasing the table instantly.<br>
-                            • <strong>Hybrid Search RAG Chatbot:</strong> Built a highly accurate, restaurant-specific
-                            AI assistant using a Retrieval-Augmented Generation (RAG) architecture. Fused Qdrant (Vector
-                            DB) dense semantic search with Minisearch (BM25) sparse keyword search to provide targeted
-                            context to the Gemini LLM.<br>
-                            • <strong>Background Queuing (BullMQ):</strong> Integrated BullMQ and Redis to handle
-                            asynchronous, non-blocking tasks like dispatching confirmation emails and processing booking
-                            expirations, ensuring API responsiveness.<br>
-                            • <strong>High-Performance UI:</strong> Utilized React Query for robust client-side caching
-                            to prevent redundant network requests. Implemented Infinite Scroll pagination to seamlessly
-                            fetch data in chunks, reducing initial load times.<br>
-                            • <strong>State Management:</strong> Architected complex global states (auth, cart data)
-                            using Redux Toolkit, and maintained a responsive, constraint-based UI with Tailwind CSS.<br>
-                            • <strong>Containerized Deployment:</strong> Containerized the application with Docker for
-                            consistency. Deployed onto an AWS EC2 instance using Nginx as a reverse proxy for traffic
-                            routing and SSL termination.</p>
-                        <p class="service-para" style="margin-top: 15px;"><strong>Tech Stack:</strong> React (v19),
-                            Redux Toolkit, Tailwind CSS, React Query, Node.js, Express.js (v5), MongoDB, Redis, Qdrant,
-                            LangChain, Google Gemini API, BullMQ, Git, Docker, AWS EC2, Nginx.</p>
-                        <div style="margin-top: 20px; display: flex; gap: 25px; font-size: 16px;">
-                            <a href="https://restaurento.mithulmj.online/" target="_blank"
-                                style="color: var(--color-primary); font-weight: 700; text-decoration: none; transition: 0.3s;"
-                                onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'">
-                                <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 6px;"></i> Live
-                                Demo
-                            </a>
-                            <a href="https://github.com/mithul-mj/restaurento" target="_blank"
-                                style="color: var(--color-primary); font-weight: 700; text-decoration: none; transition: 0.3s;"
-                                onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'">
-                                <i class="fa-brands fa-github" style="margin-right: 6px;"></i> Source Code
-                            </a>
-                        </div>
-                    </div>
-
-                </div>
-                <div class="col-lg-6">
-                    <div class="service-card-user-image">
-                        <img class="tmp-scroll-trigger tmp-zoom-in animation-order-1" src="image1/my-image2.png"
-                            alt="Mithul MJ - Projects and Work">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- Tpm Latest Service Area End -->
-
-    <!-- Tpm Education Experience Area Start -->
-    <section class="education-experience tmp-section-gapTop">
-        <div class="container">
-            <div class="section-head mb--50">
-                <div class="section-sub-title center-title tmp-scroll-trigger tmp-fade-in animation-order-1">
-                    <span class="subtitle" id="my-education">Education & Experience</span>
-                </div>
-                <h2 class="title split-collab tmp-scroll-trigger tmp-fade-in animation-order-2">Empowering creativity
-                    through technology
-                    <br>and hands-on learning.
-                </h2>
-                <p class="description section-sm tmp-scroll-trigger tmp-fade-in animation-order-3">With a diploma in
-                    Computer Engineering and ongoing full-stack training at Brototype, I blend academic knowledge with
-                    real-world experience. My journey includes building AI models, web applications, and Android apps —
-                    all aimed at solving practical problems through code.</p>
-            </div>
-            <h2 class="custom-title mb-32 tmp-scroll-trigger tmp-fade-in animation-order-1">Education <span><img
-                        src="assets/images/custom-line/custom-line.png" alt="custom-line"></span>
-            </h2>
-            <div class="row g-5">
-                <div class="col-lg-6 col-sm-6">
-                    <div class="education-experience-card tmponhover tmp-scroll-trigger tmp-fade-in animation-order-1">
-                        <h4 class="edu-sub-title">Diploma in Computer Engineering</h4>
-                        <h2 class="edu-title">July 2022 – June 2025</h2>
-                        <p class="edu-para">Maharaja's Technological Institute — CGPA: 8.64. Strong foundation in
-                            software engineering and practical programming.</p>
-                    </div>
-                </div>
-                <div class="col-lg-6 col-sm-6">
-                    <div class="education-experience-card tmponhover tmp-scroll-trigger tmp-fade-in animation-order-2">
-                        <h4 class="edu-sub-title">Higher Secondary (Computer Science)</h4>
-                        <h2 class="edu-title">June 2020 – March 2022</h2>
-                        <p class="edu-para">C J M A H S S varandarapilly — 82%. Built a solid academic foundation in
-                            programming logic, mathematics, and core computer science principles.</p>
-                    </div>
-                </div>
-                <div class="col-lg-6 col-sm-6">
-                    <div class="education-experience-card tmponhover tmp-scroll-trigger tmp-fade-in animation-order-3">
-                        <h4 class="edu-sub-title">High School</h4>
-                        <h2 class="edu-title">March 2020</h2>
-                        <p class="edu-para">C J M A H S S varandarapilly — 97%.</p>
-                    </div>
-                </div>
-
-            </div>
-            <div class="experiences-wrapper">
-                <div class="row">
-                    <div class="col-lg-6">
-                        <div class="experiences-wrap-left-content">
-                            <h2 class="custom-title mb-32 tmp-scroll-trigger tmp-fade-in animation-order-1">Experience
-                                <span><img src="assets/images/custom-line/custom-line.png" alt="custom-line"></span>
-                            </h2>
-                            <div class="experience-content tmp-scroll-trigger tmp-fade-in animation-order-1">
-                                <p class="ex-subtitle">experience</p>
-                                <h2 class="ex-name">Brototype <br>(1 Year Duration)</h2>
-                                <h3 class="ex-title">Full Stack MERN Developer Trainee</h3>
-                                <p class="ex-para">Intensive hands-on training focusing on building scalable, real-world
-                                    applications using the full MERN stack (MongoDB, Express.js, React.js, Node.js).</p>
-                            </div>
-                            <div class="experience-content tmp-scroll-trigger tmp-fade-in animation-order-2">
-                                <p class="ex-subtitle">Internship</p>
-                                <h2 class="ex-name">Ore Equipe Robotics & Genzee Technologies <br>(Apr-May 2024)</h2>
-                                <h3 class="ex-title">AI & Robotics Internship</h3>
-                                <p class="ex-para">Gained practical experience in AI and robotics, exploring data-driven
-                                    solutions and automation techniques.</p>
-                            </div>
-
-                        </div>
-                    </div>
-                    <div class="col-lg-6">
-                        <div class="experiences-wrap-right-content">
-                            <img class="tmp-scroll-trigger tmp-zoom-in animation-order-1" src="image1/my-image3.jpeg"
-                                alt="Mithul MJ - Practical Experience">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- Tpm Education Experience Area End -->
-
-
-
-    <!-- Tpm My Skill Area Start -->
-    <section class="my-skill tmp-section-gapTop">
-        <div class="container">
-            <div class="section-head text-align-left mb--50">
-                <div class="section-sub-title tmp-scroll-trigger tmp-fade-in animation-order-1">
-                    <span class="subtitle">My Skill</span>
-                </div>
-                <h2 class="title split-collab tmp-scroll-trigger tmp-fade-in animation-order-2">Practical Solutions.
-                    Smart Code. Real Impact.
-                    <br> Turning Ideas into Functional Experiences
-                </h2>
-            </div>
-            <div class="services-widget v1">
-                <div class="service-item current tmp-scroll-trigger tmp-fade-in animation-order-1">
-                    <div class="my-skill-card">
-                        <div class="card-icon">
-                            <i class="fa-light fa-server"></i>
-                        </div>
-                        <div class="card-title">
-                            <h3 class="main-title">Backend Engineering & APIs</h3>
-                            <p class="sub-title">Robust Server-Side Logic</p>
-                        </div>
-                        <p class="card-para">Architecting high-performance, distributed backend systems using Node.js
-                            and Express. Experienced in implementing advanced patterns like Redis concurrency control,
-                            BullMQ background job queuing, and Hybrid Search RAG architectures to solve complex
-                            enterprise-level challenges.</p>
-
-                    </div>
-                    <button class="service-link modal-popup"></button>
-                </div>
-                <div class="service-item tmp-scroll-trigger tmp-fade-in animation-order-2">
-                    <div class="my-skill-card">
-                        <div class="card-icon">
-                            <i class="fa-light fa-database"></i>
-                        </div>
-                        <div class="card-title">
-                            <h3 class="main-title">System Architecture & Data</h3>
-                            <p class="sub-title">Building for Scale</p>
-                        </div>
-                        <p class="card-para">Engineering resilient, highly concurrent data pipelines. Proficient in
-                            leveraging Qdrant Vector DBs for AI-driven retrieval, implementing distributed caching
-                            strategies, and designing complex global states with Redux Toolkit and React Query for
-                            optimized, seamless performance.</p>
-
-                    </div>
-                    <button class="service-link modal-popup"></button>
-                </div>
-                <div class="service-item tmp-scroll-trigger tmp-fade-in animation-order-3">
-                    <div class="my-skill-card">
-                        <div class="card-icon">
-                            <i class="fa-light fa-cloud"></i>
-                        </div>
-                        <div class="card-title">
-                            <h3 class="main-title">Cloud Infrastructure & DevOps</h3>
-                            <p class="sub-title">Production-Ready Deployments</p>
-                        </div>
-                        <p class="card-para">Proficient in managing end-to-end cloud infrastructure. I containerize
-                            applications using Docker to ensure environment consistency and deploy highly available
-                            architectures on AWS EC2, utilizing Nginx as a secure reverse proxy for optimal traffic
-                            routing.</p>
-
-                    </div>
-                    <button class="service-link modal-popup"></button>
-                </div>
-                <div class="active-bg wow fadeInUp mleave"></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Tpm Get In touch start -->
-    <section class="get-in-touch-area tmp-section-gapTop mb-4">
-        <div class="container">
-            <div class="contact-get-in-touch-wrap">
-                <div class="get-in-touch-wrapper tmponhover">
-                    <div class="row g-5 align-items-center">
-                        <div class="col-lg-5">
-                            <div class="section-head text-align-left">
-                                <div class="section-sub-title tmp-scroll-trigger tmp-fade-in animation-order-1">
-                                    <span class="subtitle">GET IN TOUCH</span>
-                                </div>
-                                <h2 class="title split-collab tmp-scroll-trigger tmp-fade-in animation-order-2">Let’s
-                                    Build Something Great Together </h2>
-                                <p class="description tmp-scroll-trigger tmp-fade-in animation-order-3">Have an idea,
-                                    need a developer, or just want to connect? I’m open to collaborations, freelance
-                                    opportunities, and full-time roles. Let’s turn ideas into real, working solutions.
-                                </p>
-                            </div>
-                        </div>
-                        <div class="col-lg-7">
-                            <div class="contact-inner">
-                                <div class="contact-form" id="my-contact">
-
-                                    <form class="tmp-dynamic-form" id="contact-form" method="POST"
-                                        onsubmit="return sendEmail(event);">
-
-                                        <!-- 🔧 Hidden configuration fields -->
-                                        <input type="hidden" name="_template" value="table">
-                                        <input type="hidden" name="_captcha" value="true">
-                                        <input type="hidden" name="_subject" value="New Contact From Portfolio">
-                                        <input type="hidden" name="_autoresponse"
-                                            value="Thanks for reaching out! I’ll get back to you soon.">
-                                        <input type="text" name="_honey" style="display:none">
-
-                                        <div class="contact-form-wrapper row">
-                                            <div class="col-lg-6">
-                                                <div class="form-group">
-                                                    <input class="input-field" name="name" id="contact-name"
-                                                        placeholder="Your Name" type="text" required>
-                                                </div>
-                                            </div>
-
-                                            <div class="col-lg-6">
-                                                <div class="form-group">
-                                                    <input class="input-field" id="contact-phone" name="phone"
-                                                        placeholder="Phone Number" type="number" required>
-                                                </div>
-                                            </div>
-
-                                            <div class="col-lg-6">
-                                                <div class="form-group">
-                                                    <input class="input-field" id="contact-email" name="email"
-                                                        placeholder="Your Email" type="email" required>
-                                                </div>
-                                            </div>
-
-                                            <div class="col-lg-6">
-                                                <div class="form-group">
-                                                    <!-- ✅ Renamed from 'subject' to avoid conflict -->
-                                                    <input class="input-field" type="text" id="subject"
-                                                        name="form_subject" placeholder="Subject">
-                                                </div>
-                                            </div>
-
-                                            <div class="col-lg-12">
-                                                <div class="form-group">
-                                                    <textarea class="input-field" placeholder="Your Message"
-                                                        name="message" id="contact-message" required></textarea>
-                                                </div>
-                                            </div>
-
-                                            <div class="col-lg-12">
-                                                <div class="tmp-button-here">
-                                                    <button class="tmp-btn hover-icon-reverse radius-round w-100"
-                                                        name="submit" type="submit" id="submit">
-                                                        <span class="icon-reverse-wrapper">
-                                                            <span class="btn-text">Appointment Now</span>
-                                                            <span class="btn-icon"><i
-                                                                    class="fa-sharp fa-regular fa-arrow-right"></i></span>
-                                                            <span class="btn-icon"><i
-                                                                    class="fa-sharp fa-regular fa-arrow-right"></i></span>
-                                                        </span>
-                                                    </button>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </form>
-                                    <div id="my-form-message" class="error"></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Start Footer Area  -->
-    <!-- Start Footer Area  -->
-    <footer class="footer-area footer-style-one-wrapper bg-color-footer bg_images tmp-section-gap">
-        <div class="container">
-            <div class="footer-main footer-style-one">
-                <div class="row g-5">
-                    <div class="col-lg-5 col-md-6">
-                        <div class="single-footer-wrapper border-right mr--20">
-
-                            <p class="description"><span>Get Ready</span> To Create Great</p>
-                            <!-- <form action="#" class="newsletter-form-1 mt--40">
-                                <input type="email" placeholder="Email Adress">
-                                <span class="form-icon"><i class="fa-regular fa-envelope"></i></span>
-                            </form> -->
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6">
-                        <div class="single-footer-wrapper quick-link-wrap">
-                            <h5 class="ft-title">Quick Link</h5>
-                            <ul class="ft-link tmp-link-animation">
-                                <li>
-                                    <a href="#my-about">About Me</a>
-                                </li>
-                                <li>
-                                    <a href="#my-education">Education</a>
-                                </li>
-                                <li>
-                                    <a href="#my-contact">Contact Me</a>
-                                </li>
-                                <li>
-                                    <a href="#my-skills">Skills</a>
-                                </li>
-                                <li>
-                                    <a href="#my-home">Home</a>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-md-6">
-                        <div class="single-footer-wrapper contact-wrap">
-                            <h5 class="ft-title">Contact </h5>
-                            <ul class="ft-link tmp-link-animation">
-                                <li><span class="ft-icon"><i class="fa-solid fa-envelope"></i></span><a
-                                        href="#">mithulmj2004@gmail.com</a></li>
-                                <li><span class="ft-icon"><i class="fa-solid fa-location-dot"></i></span>680302
-                                    Manjaly(H) Vendore,Thrissur,kerala</li>
-                                <li><span class="ft-icon"><i class="fa-solid fa-phone"></i></span><a
-                                        href="#">9447614992</a></li>
-                            </ul>
-                            <div class="social-link footer">
-                                <a href="href=" https://www.instagram.com/mithul.mj/" target="_blank""><i class="
-                                    fa-brands fa-instagram"></i></a>
-                                <a target="_blank" href="https://www.linkedin.com/in/mithul-mj/"><i
-                                        class="fa-brands fa-linkedin-in"></i></a>
-                                <a href="https://github.com/mithul-mj" target="_blank"><i
-                                        class="fa-brands fa-github"></i></a>
-                                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </footer>
-    <div class="copyright-area-one">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="main-wrapper">
-                        <p class="copy-right-para tmp-link-animation"> ©<a href="#">Mithul MJ </a>
-                            <script>
-                                document.write(new Date().getFullYear())
-                            </script> | All Rights Reserved
-                        </p>
-                        <ul class="tmp-link-animation">
-                            <li><a href="#">Terms & Condition</a></li>
-                            <li><a href="#">Privacy Policy</a></li>
-                            <li><a href="contact.html">Contact Us</a></li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- End Footer Area  -->
-    <!-- End Footer Area  -->
-
-    <!-- progress area start -->
-    <div class="scrollToTop" style="display: block;">
-        <div class="arrowUp">
-            <i class="fa-light fa-arrow-up"></i>
-        </div>
-        <div class="water" style="transform: translate(0px, 87%);">
-            <svg viewBox="0 0 560 20" class="water_wave water_wave_back">
-                <use xlink:href="#wave"></use>
-            </svg>
-            <svg viewBox="0 0 560 20" class="water_wave water_wave_front">
-                <use xlink:href="#wave"></use>
-            </svg>
-            <svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
-                viewBox="0 0 560 20" style="display: none;">
-                <symbol id="wave">
-                    <path
-                        d="M420,20c21.5-0.4,38.8-2.5,51.1-4.5c13.4-2.2,26.5-5.2,27.3-5.4C514,6.5,518,4.7,528.5,2.7c7.1-1.3,17.9-2.8,31.5-2.7c0,0,0,0,0,0v20H420z"
-                        fill="#FF014F"></path>
-                    <path
-                        d="M420,20c-21.5-0.4-38.8-2.5-51.1-4.5c-13.4-2.2-26.5-5.2-27.3-5.4C326,6.5,322,4.7,311.5,2.7C304.3,1.4,293.6-0.1,280,0c0,0,0,0,0,0v20H420z"
-                        fill="#FF014F"></path>
-                    <path
-                        d="M140,20c21.5-0.4,38.8-2.5,51.1-4.5c13.4-2.2,26.5-5.2,27.3-5.4C234,6.5,238,4.7,248.5,2.7c7.1-1.3,17.9-2.8,31.5-2.7c0,0,0,0,0,0v20H140z"
-                        fill="#FF014F"></path>
-                    <path
-                        d="M140,20c-21.5-0.4-38.8-2.5-51.1-4.5c-13.4-2.2-26.5-5.2-27.3-5.4C46,6.5,42,4.7,31.5,2.7C24.3,1.4,13.6-0.1,0,0c0,0,0,0,0,0l0,20H140z"
-                        fill="#FF014F"></path>
-                </symbol>
-            </svg>
-
-        </div>
-    </div>
-
-
-
-
-
-
-    <div class="demo-modal-area">
-        <div class="wrapper">
-            <div class="tmp-modal-inner">
-                <div class="close-icon">
-                    <button class="demo-close-btn"><span><i class="fa-sharp fa-light fa-xmark"></i></span></button>
-                </div>
-                <div class="demo-top text-center">
-                    <h4 class="title">Reeni</h4>
-                    <p class="subtitle">A personal portfolio website is your digital resume—a place to showcase your
-                        work,
-                        skills, and achievements.</p>
-                </div>
-                <ul class="popuptab-area nav nav-tabs" id="popuptab" role="tablist">
-                    <li class="nav-item">
-                        <a class="nav-link active demo-dark" id="demodark-tab" data-bs-toggle="tab" href="#demodark"
-                            role="tab" aria-controls="demodark" aria-selected="true">Dark Demo</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link demo-light" id="demolight-tab" data-bs-toggle="tab" href="#demolight"
-                            role="tab" aria-controls="demolight" aria-selected="false">Light Demo</a>
-                    </li>
-                </ul>
-                <div class="tab-content" id="popuptabContent">
-                    <div class="tab-pane show active" id="demodark" role="tabpanel" aria-labelledby="demodark-tab">
-                        <div class="content">
-                            <div class="row">
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index.html">
-                                                    <img class="w-100" src="assets/images/demo/home-1.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index.html">Main Demo</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-02.html">
-                                                    <img class="w-100" src="assets/images/demo/home-2.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-02.html">Demo 02</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-03.html">
-                                                    <img class="w-100" src="assets/images/demo/home-3.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-03.html">Demo 03</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-04.html">
-                                                    <img class="w-100" src="assets/images/demo/home-4.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-04.html">Demo 04</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-05.html">
-                                                    <img class="w-100" src="assets/images/demo/home-5.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-05.html">Demo 05</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-06.html">
-                                                    <img class="w-100" src="assets/images/demo/home-6.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-06.html">Demo 06</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-07.html">
-                                                    <img class="w-100" src="assets/images/demo/home-7.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-07.html">Demo 07</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-08.html">
-                                                    <img class="w-100" src="assets/images/demo/home-8.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-08.html">Demo 08</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-09.html">
-                                                    <img class="w-100" src="assets/images/demo/home-9.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-09.html">Demo 09</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-10.html">
-                                                    <img class="w-100" src="assets/images/demo/home-10.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-10.html">Demo 10</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-11.html">
-                                                    <img class="w-100" src="assets/images/demo/home-11.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-11.html">Demo 11</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-12.html">
-                                                    <img class="w-100" src="assets/images/demo/home-12.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-12.html">Demo 12</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-13.html">
-                                                    <img class="w-100" src="assets/images/demo/home-13.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-12.html">Demo 13</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-
-
-                            </div>
-                        </div>
-                    </div>
-
-
-                    <div class="tab-pane" id="demolight" role="tabpanel" aria-labelledby="demolight-tab">
-                        <div class="content">
-                            <div class="row">
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-white.html">
-                                                    <img class="w-100" src="assets/images/demo/home-1-white.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-white.html">Main Demo</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-02-white.html">
-                                                    <img class="w-100" src="assets/images/demo/home-2-white.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-02-white.html">Demo 02</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-03-white.html">
-                                                    <img class="w-100" src="assets/images/demo/home-3-white.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-03-white.html">Demo 03</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-04-white.html">
-                                                    <img class="w-100" src="assets/images/demo/home-4-white.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-04-white.html">Demo 04</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-05-white.html">
-                                                    <img class="w-100" src="assets/images/demo/home-5-white.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-05-white.html">Demo 05</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-06-white.html">
-                                                    <img class="w-100" src="assets/images/demo/home-6-white.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-06-white.html">Demo 06</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-07-white.html">
-                                                    <img class="w-100" src="assets/images/demo/home-7-white.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-07-white.html">Demo 07</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-08-white.html">
-                                                    <img class="w-100" src="assets/images/demo/home-8-white.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-08-white.html">Demo 08</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-09-white.html">
-                                                    <img class="w-100" src="assets/images/demo/home-9-white.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-09-white.html">Demo 09</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-10-white.html">
-                                                    <img class="w-100" src="assets/images/demo/home-10-white.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-10-white.html">Demo 10</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-11-white.html">
-                                                    <img class="w-100" src="assets/images/demo/home-11-white.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-11-white.html">Demo 11</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-12-white.html">
-                                                    <img class="w-100" src="assets/images/demo/home-12-white.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-12-white.html">Demo 12</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-                                <!-- Start Single Content  -->
-                                <div class="col-lg-4 col-md-6 col-12">
-                                    <div class="single-demo">
-                                        <div class="inner">
-                                            <div class="thumbnail">
-                                                <a href="index-13-white.html">
-                                                    <img class="w-100" src="assets/images/demo/home-13-white.png"
-                                                        alt="Personal Portfolio">
-                                                    <span class="overlay-content">
-                                                        <span class="overlay-text">View Demo <i
-                                                                class="feather-external-link"></i></span>
-                                                    </span>
-                                                </a>
-                                            </div>
-                                            <div class="inner">
-                                                <h3 class="title"><a href="index-12-white.html">Demo 13</a></h3>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- End Single Content  -->
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <script src="assets/js/vendor/jquery.js"></script>
-    <script src="assets/js/vendor/jquery-ui.min.js"></script>
-    <script src="assets/js/vendor/waypoints.min.js"></script>
-
-    <script src="assets/js/plugins/odometer.js"></script>
-    <script src="assets/js/vendor/appear.js"></script>
-
-
-    <script src="assets/js/vendor/jquery-one-page-nav.js"></script>
-    <script src="assets/js/plugins/swiper.js"></script>
-
-    <script src="assets/js/plugins/gsap.js"></script>
-    <script src="assets/js/plugins/splittext.js"></script>
-    <script src="assets/js/plugins/scrolltigger.js"></script>
-    <script src="assets/js/plugins/scrolltoplugins.js"></script>
-    <script src="assets/js/plugins/smoothscroll.js"></script>
-    <!-- bootstrap Js-->
-    <script src="assets/js/vendor/bootstrap.min.js"></script>
-    <script src="assets/js/vendor/waw.js"></script>
-    <script src="assets/js/plugins/isotop.js"></script>
-    <script src="assets/js/plugins/animation.js"></script>
-    <script src="assets/js/plugins/contact.form.js"></script>
-    <script src="assets/js/vendor/backtop.js"></script>
-    <script src="assets/js/plugins/text-type.js"></script>
-    <!-- custom Js -->
-    <script src="assets/js/main.js"></script>
-    <!-- email js -->
-    <script src="validation.js"></script>
-    <script>
-        function onSubmit(token) {
-            document.getElementById("demo-form").submit();
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="B6z1rDwv4zolxGF2vwwlW3k_vpub4ryp5ZPtU2XigdQ">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Portfolio of Mithul MJ, a Full Stack Developer building real-time web applications, REST APIs, and AI-powered systems with React, Node.js, TypeScript, and Python.">
+  <meta name="author" content="Mithul MJ">
+  <meta name="theme-color" content="#faf9f7">
+  <link rel="canonical" href="https://mithul-mj.github.io/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mithul MJ">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:url" content="https://mithul-mj.github.io/">
+  <meta property="og:title" content="Mithul MJ | Full Stack Developer">
+  <meta property="og:description" content="Full Stack Developer building real-time web applications, REST APIs, and AI-powered systems with React, Node.js, TypeScript, and Python.">
+  <meta property="og:image" content="https://mithul-mj.github.io/images/hero-portrait.webp">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:width" content="1100">
+  <meta property="og:image:height" content="1100">
+  <meta property="og:image:alt" content="Portrait of Mithul MJ, Full Stack Developer">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Mithul MJ | Full Stack Developer">
+  <meta name="twitter:description" content="Full Stack Developer building real-time web applications, REST APIs, and AI-powered systems with React, Node.js, TypeScript, and Python.">
+  <meta name="twitter:image" content="https://mithul-mj.github.io/images/hero-portrait.webp">
+  <meta name="twitter:image:alt" content="Portrait of Mithul MJ, Full Stack Developer">
+
+  <title>Mithul MJ | Full Stack Developer</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Preload Hero Image -->
+  <link rel="preload" as="image" href="images/hero-portrait.webp" fetchpriority="high">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Mithul MJ",
+      "jobTitle": "Full Stack Developer",
+      "url": "https://mithul-mj.github.io/",
+      "image": "https://mithul-mj.github.io/images/hero-portrait.webp",
+      "email": "mailto:mithulmj2004@gmail.com",
+      "telephone": "+919447614992",
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "Maharaja's Technological Institute, Thrissur"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Thrissur",
+        "addressRegion": "Kerala",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://github.com/mithul-mj",
+        "https://www.linkedin.com/in/mithul-mj/",
+        "https://www.instagram.com/mithul.mj/"
+      ],
+      "knowsAbout": [
+        "JavaScript",
+        "TypeScript",
+        "Python",
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "PostgreSQL",
+        "Redis",
+        "BullMQ",
+        "RabbitMQ",
+        "Kafka",
+        "LangChain",
+        "RAG",
+        "Qdrant",
+        "Docker",
+        "AWS EC2",
+        "NGINX"
+      ]
+    }
+  </script>
+
+  <!-- Prevent theme flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
         }
-    </script>
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Mithul MJ Home">
+        Mithul<span class="brand-dot">.</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation" id="primary-nav">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn theme-toggle" id="theme-toggle" aria-label="Toggle color theme" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+        </button>
+
+        <a href="Mithul_MJ_Resume.pdf" download="Mithul_MJ_Resume.pdf" class="btn btn-sm btn-outline header-cv">
+          Resume
+        </a>
+
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg class="icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"/>
+            <line x1="3" y1="17" x2="21" y2="17"/>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile navigation -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="container">
+        <ul class="mobile-nav-list">
+          <li><a href="#about" class="mobile-nav-link">About</a></li>
+          <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+          <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+          <li><a href="#education" class="mobile-nav-link">Education</a></li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+          <li>
+            <a href="Mithul_MJ_Resume.pdf" download="Mithul_MJ_Resume.pdf" class="btn btn-primary btn-block">
+              Download Resume
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content hero-enter">
+          <h1 class="hero-title">
+            Hi, I’m Mithul MJ<span class="accent">.</span><br>
+            <span class="hero-subtitle-line">Full Stack Developer</span>
+          </h1>
+
+          <p class="hero-lead">
+            Full Stack Developer building real-time web applications, REST APIs, and AI-powered
+            systems with React, Node.js, TypeScript, and Python. Experienced in database design,
+            background jobs, authentication, and cloud deployment.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              View Projects
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+            <a href="Mithul_MJ_Resume.pdf" download="Mithul_MJ_Resume.pdf" class="btn btn-outline">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              Download CV
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="social-links" aria-label="Social links">
+              <a href="https://github.com/mithul-mj" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub profile">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/mithul-mj/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn profile">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                  <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                </svg>
+              </a>
+              <a href="https://www.instagram.com/mithul.mj/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram profile">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+              </a>
+            </div>
+            <span class="hero-location">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              Thrissur, Kerala
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-media hero-enter-media">
+          <div class="portrait-frame">
+            <img
+              src="images/hero-portrait.webp"
+              alt="Portrait of Mithul MJ, Full Stack Developer"
+              width="1100"
+              height="1100"
+              fetchpriority="high"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights -->
+    <section class="highlights" aria-label="Key highlights">
+      <div class="container">
+        <div class="highlights-grid reveal">
+          <div class="stat-item">
+            <span class="stat-value">10+</span>
+            <span class="stat-label">Projects built through MERN stack training at Brototype</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">31</span>
+            <span class="stat-label">One-on-one code reviews with industry engineers</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">Top 5</span>
+            <span class="stat-label">Among 42 teams &amp; 210 participants in HireD Buildathon 2026</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">8.64</span>
+            <span class="stat-label">CGPA/10 in Diploma in Computer Engineering</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="image-card image-card-square">
+            <img
+              src="images/presenting-session.webp"
+              alt="Mithul MJ focused while presenting with a microphone"
+              width="1100"
+              height="1080"
+              loading="lazy"
+            >
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <p class="eyebrow">About</p>
+          <h2 class="section-title">Real-time interfaces backed by resilient systems.</h2>
+          <p class="section-text">
+            I’m a Full Stack Developer from Thrissur, Kerala, building real-time web applications,
+            REST APIs, and AI-powered systems with React, Node.js, TypeScript, and Python.
+          </p>
+          <p class="section-text">
+            From Redis seat locking and BullMQ retry pipelines to Hybrid Search RAG chatbots and
+            Chrome extensions, I focus on clean database design, secure authentication, and
+            production-ready cloud deployments.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Skills &amp; Stack</p>
+          <h2 class="section-title">Technologies I work with</h2>
+          <p class="section-lead">Tools and frameworks I use to design, build, test, and ship full-stack web applications.</p>
+        </div>
+
+        <div class="skills-grid reveal">
+          <article class="skill-card">
+            <h3 class="skill-heading">Languages</h3>
+            <ul class="tag-list">
+              <li class="tag">JavaScript</li>
+              <li class="tag">TypeScript</li>
+              <li class="tag">Java</li>
+              <li class="tag">C</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3 class="skill-heading">Frontend</h3>
+            <ul class="tag-list">
+              <li class="tag">React.js</li>
+              <li class="tag">Redux Toolkit</li>
+              <li class="tag">TanStack Query</li>
+              <li class="tag">Tailwind CSS</li>
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+              <li class="tag">Vite</li>
+              <li class="tag">Zod</li>
+              <li class="tag">Chrome Extensions</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3 class="skill-heading">Backend</h3>
+            <ul class="tag-list">
+              <li class="tag">Node.js</li>
+              <li class="tag">Express.js</li>
+              <li class="tag">REST APIs</li>
+              <li class="tag">Socket.IO</li>
+              <li class="tag">JWT</li>
+              <li class="tag">BullMQ</li>
+              <li class="tag">RabbitMQ</li>
+              <li class="tag">Kafka</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3 class="skill-heading">Databases</h3>
+            <ul class="tag-list">
+              <li class="tag">MongoDB</li>
+              <li class="tag">PostgreSQL</li>
+              <li class="tag">MySQL</li>
+              <li class="tag">Redis</li>
+              <li class="tag">Mongoose</li>
+              <li class="tag">Prisma</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3 class="skill-heading">AI &amp; Integrations</h3>
+            <ul class="tag-list">
+              <li class="tag">LangChain</li>
+              <li class="tag">RAG</li>
+              <li class="tag">Qdrant</li>
+              <li class="tag">Gemini API</li>
+              <li class="tag">Groq API</li>
+              <li class="tag">Razorpay</li>
+              <li class="tag">Firebase</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3 class="skill-heading">DevOps &amp; Tools</h3>
+            <ul class="tag-list">
+              <li class="tag">Docker</li>
+              <li class="tag">AWS EC2</li>
+              <li class="tag">NGINX</li>
+              <li class="tag">Git</li>
+              <li class="tag">GitHub</li>
+              <li class="tag">Postman</li>
+              <li class="tag">Vercel</li>
+              <li class="tag">Render</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Selected Work</p>
+          <h2 class="section-title">Featured projects</h2>
+          <p class="section-lead">Production-focused engineering solving real-time concurrency, async AI pipelines, and multi-tenant workflows.</p>
+        </div>
+
+        <div class="projects-stack">
+          <article class="project-feature-arch reveal">
+            <div class="project-overview">
+              <span class="project-badge mono">01 · Real-Time Full Stack + RAG</span>
+              <h3 class="project-title">Restaurento</h3>
+              <p class="project-summary">
+                Real-time restaurant reservation and food pre-ordering platform featuring live
+                availability, role-based access control, and Razorpay payment integration.
+              </p>
+
+              <ul class="tag-list project-tags">
+                <li class="tag">React</li>
+                <li class="tag">Node.js</li>
+                <li class="tag">Express</li>
+                <li class="tag">MongoDB</li>
+                <li class="tag">Mongoose</li>
+                <li class="tag">Redis</li>
+                <li class="tag">BullMQ</li>
+                <li class="tag">Docker</li>
+                <li class="tag">Google OAuth</li>
+              </ul>
+
+              <div class="project-links">
+                <a href="https://restaurento.mithulmj.online/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  Live Demo
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                    <polyline points="15 3 21 3 21 9"/>
+                    <line x1="10" y1="14" x2="21" y2="3"/>
+                  </svg>
+                </a>
+                <a href="https://github.com/mithul-mj/restaurento" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                  GitHub
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <div class="project-arch">
+              <h4 class="project-arch-title mono">Key Highlights</h4>
+              <ul class="project-points">
+                <li>
+                  <strong>Real-Time Booking:</strong> Full-stack reservation and pre-ordering platform with live availability, RBAC, and Razorpay payments.
+                </li>
+                <li>
+                  <strong>Redis Seat Locking:</strong> TTL-based locks prevent race conditions and concurrent double-bookings.
+                </li>
+                <li>
+                  <strong>Hybrid Search RAG Chatbot:</strong> Built with LangChain, Qdrant, BM25, Reciprocal Rank Fusion, and Google Gemini API.
+                </li>
+                <li>
+                  <strong>Queues &amp; Cloud:</strong> BullMQ background jobs with automatic retries, Dockerized and deployed on AWS EC2 with NGINX and SSL.
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-feature-arch reveal">
+            <div class="project-overview">
+              <span class="project-badge mono">02 · AI-Powered Active Recall</span>
+              <h3 class="project-title">Ormayundo</h3>
+              <p class="project-summary">
+                Chrome extension and web dashboard that transform highlighted webpage content into
+                AI-generated flashcards with adaptive spaced repetition.
+              </p>
+
+              <ul class="tag-list project-tags">
+                <li class="tag">React</li>
+                <li class="tag">Node.js</li>
+                <li class="tag">Express</li>
+                <li class="tag">MongoDB</li>
+                <li class="tag">Mongoose</li>
+                <li class="tag">Redis</li>
+                <li class="tag">BullMQ</li>
+                <li class="tag">Docker</li>
+                <li class="tag">Google OAuth</li>
+                <li class="tag">Groq API</li>
+              </ul>
+
+              <div class="project-links">
+                <a href="https://ormayundo-app.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  Live Demo
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                    <polyline points="15 3 21 3 21 9"/>
+                    <line x1="10" y1="14" x2="21" y2="3"/>
+                  </svg>
+                </a>
+                <a href="https://github.com/mithul-mj/ormayundo" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                  GitHub
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <div class="project-arch">
+              <h4 class="project-arch-title mono">Key Highlights</h4>
+              <ul class="project-points">
+                <li>
+                  <strong>Chrome Extension &amp; Dashboard:</strong> Captures highlighted webpage text and turns it into AI-generated flashcards seamlessly.
+                </li>
+                <li>
+                  <strong>Async AI Pipeline:</strong> Built with Redis and BullMQ using exponential-backoff retries for reliable flashcard generation.
+                </li>
+                <li>
+                  <strong>Spaced Repetition &amp; Analytics:</strong> Adaptive SuperMemo SM-2 scheduling, retention analytics, and Firebase push notifications.
+                </li>
+                <li>
+                  <strong>Secure Auth:</strong> JWT authentication with HTTP-only refresh cookies, silent token renewal, and Google OAuth.
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-feature-arch reveal">
+            <div class="project-overview">
+              <span class="project-badge mono">03 · B2B Multi-Tenant · Top 5 Buildathon</span>
+              <h3 class="project-title">HireD</h3>
+              <p class="project-summary">
+                B2B driver-hire and dispatch platform built in a four-member team with admin and
+                partner portals, a driver app, and a shared backend.
+              </p>
+
+              <ul class="tag-list project-tags">
+                <li class="tag">React</li>
+                <li class="tag">TypeScript</li>
+                <li class="tag">TanStack Query</li>
+              </ul>
+            </div>
+
+            <div class="project-arch">
+              <h4 class="project-arch-title mono">Key Highlights</h4>
+              <ul class="project-points">
+                <li>
+                  <strong>Multi-Tenant Architecture:</strong> Collaborated in a 4-member team across admin/partner portals, a driver app, and a shared backend.
+                </li>
+                <li>
+                  <strong>Operations Portals:</strong> Built React and TypeScript workflows for driver dispatch, trip monitoring, expense reimbursement, and invoicing.
+                </li>
+                <li>
+                  <strong>Controls &amp; Verification:</strong> Implemented driver ranking interfaces, tenant-specific UI access controls, document verification, and approvals.
+                </li>
+                <li>
+                  <strong>Cross-Stack Delivery:</strong> Contributed to the Django backend and Flutter app via AI-assisted development with API contracts, code reviews, and automated tests.
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="more-projects reveal">
+          <p>Explore more open-source repositories, experiments, and coursework on GitHub.</p>
+          <a href="https://github.com/mithul-mj?tab=repositories" target="_blank" rel="noopener noreferrer" class="text-link">
+            Browse all repositories
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"/>
+              <polyline points="12 5 19 12 12 19"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Achievements -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Background</p>
+          <h2 class="section-title">Education &amp; achievements</h2>
+        </div>
+
+        <div class="education-grid reveal">
+          <article class="education-card">
+            <span class="timeline-date mono">Jul 2025 – Present</span>
+            <h3 class="timeline-role">MERN Stack Development</h3>
+            <p class="timeline-org">Brototype</p>
+            <p class="timeline-desc">
+              Completed project-based MERN training with <strong>10+ projects</strong> and
+              <strong>31 one-on-one code reviews</strong> with industry engineers.
+            </p>
+          </article>
+
+          <article class="education-card">
+            <span class="timeline-date mono">2022 – 2025</span>
+            <h3 class="timeline-role">Diploma in Computer Engineering</h3>
+            <p class="timeline-org">Maharaja’s Technological Institute, Thrissur</p>
+            <p class="timeline-desc">
+              CGPA: <strong>8.64/10</strong>. Built strong foundations in programming, databases, and software engineering.
+            </p>
+          </article>
+        </div>
+
+        <div class="community-strip reveal">
+          <div class="community-media">
+            <img
+              src="images/speaking-stage.webp"
+              alt="Mithul MJ speaking with a microphone at a developer session"
+              width="1140"
+              height="1000"
+              loading="lazy"
+            >
+          </div>
+          <div class="community-content">
+            <p class="eyebrow">Achievements</p>
+            <h3 class="community-title">Competitive builds &amp; engineering recognition</h3>
+            <p class="section-text">
+              I enjoy turning ideas into working systems under real deadlines, reviewing code,
+              and sharing technical decisions with teams.
+            </p>
+            <ul class="compact-list">
+              <li><strong>Top 5</strong> — Among 42 teams and 210 participants in the HireD Buildathon 2026</li>
+              <li><strong>2nd Place</strong> — State-level coding competition at MTI Thrissur</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-info">
+            <p class="eyebrow">Contact</p>
+            <h2 class="section-title">Let’s build something reliable together.</h2>
+            <p class="section-text">
+              I’m open to full-time Full Stack Developer roles, collaborative builds, and
+              conversations about web engineering. Feel free to reach out directly.
+            </p>
+            <div class="contact-actions">
+              <a href="mailto:mithulmj2004@gmail.com" class="btn btn-primary">
+                Email Me
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </a>
+              <button type="button" class="btn btn-outline" id="copy-email" data-email="mithulmj2004@gmail.com" aria-label="Copy email address">
+                Copy Email
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© <span id="current-year"></span> Mithul MJ. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com/mithul-mj" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/mithul-mj/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.instagram.com/mithul.mj/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
 </body>
-
 </html>

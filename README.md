@@ -1,60 +1,46 @@
-# 💼 Mithul MJ - Personal Portfolio
+# Mithul MJ — Personal Portfolio
 
-Welcome to my **Portfolio Website** — a showcase of my projects, skills, and journey as a Full Stack Developer.  
-I am a **Full Stack Developer specializing in the MERN stack**, driven by a passion for clean, efficient code and building robust, production-ready backend architectures.
+A clean, lightweight, and accessible portfolio site showcasing my work as a **Full Stack Developer** specializing in React.js, the MERN stack, backend engineering, and applied AI (RAG).
 
----
+**Live Site:** [mithul-mj.github.io](https://mithul-mj.github.io/)
 
-## 👨‍💻 About Me
+## Highlights
 
-I specialize in **architecting high-performance, distributed backend systems** and building dynamic, scalable web applications. With hands-on experience in the **MERN Stack**, I excel in solving complex enterprise-level challenges using advanced patterns like **Redis concurrency control**, **BullMQ background job queuing**, and **Hybrid Search RAG architectures**. 
+- Zero framework bloat — built with semantic HTML5, modern CSS3, and vanilla ES6+ JavaScript
+- Responsive editorial layout with light & dark theme toggle (respects system preference)
+- Accessible navigation, skip link, keyboard focus states, and `prefers-reduced-motion` support
+- Optimized WebP photography and inline SVG icons for fast load times
+- SEO metadata, Open Graph tags, JSON-LD `Person` schema, `robots.txt`, and `sitemap.xml`
+- Direct contact card with one-click email copy, phone, location, and profile links
 
-I believe in **continuous learning**, **clean code**, and **performance-first system design**.
+## Project Structure
 
----
+```text
+.
+├── index.html              # Semantic markup & SEO metadata
+├── css/
+│   └── style.css           # Design tokens, layout, responsive & dark mode styles
+├── js/
+│   └── main.js             # Theme toggle, nav, scroll reveal & copy email
+├── images/
+│   ├── hero-portrait.webp
+│   ├── speaking-stage.webp
+│   └── presenting-session.webp
+├── favicon.svg
+├── Mithul_MJ_Resume.pdf
+├── robots.txt
+├── sitemap.xml
+└── README.md
+```
 
-## 🧰 Tech Stack
+## Featured Projects
 
-- **Languages:** JavaScript, Python, Java, C, PHP
-- **Frontend:** React.js, Vite, Redux Toolkit, React Query, React Router, Tailwind CSS, HTML5, CSS3
-- **Backend:** Node.js, Express.js, REST APIs, Socket.io, JWT, BullMQ, RAG
-- **Databases:** MongoDB, Redis, Qdrant (Vector DB), MySQL
-- **Cloud & DevOps:** Docker, AWS EC2, NGINX, Vercel
-- **Tools:** Git, GitHub, VS Code, Postman, Cloudinary, Razorpay
+- **Restaurento** — Real-time restaurant reservation & food pre-ordering platform with Redis TTL seat locking, Hybrid Search RAG (LangChain, Qdrant, BM25, Reciprocal Rank Fusion, Gemini API), BullMQ retries, Razorpay payments, Docker, AWS EC2, and NGINX. ([Live](https://restaurento.mithulmj.online/) · [GitHub](https://github.com/mithul-mj/restaurento))
+- **Ormayundo** — AI-powered active recall Chrome extension & web dashboard turning highlighted text into flashcards with Redis/BullMQ async pipelines, SuperMemo SM-2 spaced repetition, Firebase push notifications, HTTP-only JWT refresh cookies, and Groq API. ([Live](https://ormayundo-app.vercel.app/) · [GitHub](https://github.com/mithul-mj/ormayundo))
+- **HireD** — B2B multi-tenant driver-hire & dispatch platform (Top 5 / 42 teams at HireD Buildathon 2026) with React/TypeScript portals, Django backend, and Flutter app.
 
----
+## Contact
 
-## 📁 Featured Projects
-
-### 🍽️ Restaurento (Full-Stack MERN + RAG)
-A highly scalable, full-stack restaurant reservation and management platform built to handle high concurrency.
-- **Concurrency Control:** Implemented temporary Seat Locking with Redis and TTL to prevent double-booking.
-- **Hybrid Search RAG:** Built an AI assistant using Qdrant (semantic) and Minisearch (BM25) fused with Gemini LLM.
-- **Background Queuing:** Integrated BullMQ and Redis for non-blocking email dispatch and booking expirations.
-- **Deployment:** Containerized with Docker and deployed on AWS EC2 using NGINX as a reverse proxy.
-- *Tech:* React, Redux Toolkit, Tailwind CSS, React Query, Node.js, Express.js, MongoDB, Redis, Qdrant, BullMQ, Docker, AWS EC2, NGINX.
-
-*(Note: Other projects such as my React To-Do App, Android Contact Manager, and PHP Library Management System are also showcased in my GitHub repositories as part of my learning journey).*
-
----
-
-## 🧠 Interests
-
-- 🌐 Full-Stack Web Development & System Architecture
-- ☁️ Cloud Infrastructure & Containerization
-- ⚙️ Scalable API Design & Background Queuing
-- 🤖 Applied AI & Retrieval-Augmented Generation (RAG)
-
----
-
-## 📫 Connect With Me
-
-- 💻 **GitHub:** [github.com/mithul-mj](https://github.com/mithul-mj)  
-- 💼 **LinkedIn:** [linkedin.com/in/mithul-mj](https://www.linkedin.com/in/mithul-mj/)  
-- 📧 **Email:** mithulmj2004@gmail.com  
-
----
-
-## 🏁 Future Goals
-
-To continue engineering resilient, highly concurrent software systems, mastering scalable cloud infrastructure, and contributing to impactful tech solutions at scale.
+- GitHub: [github.com/mithul-mj](https://github.com/mithul-mj)
+- LinkedIn: [linkedin.com/in/mithul-mj](https://www.linkedin.com/in/mithul-mj/)
+- Email: mithulmj2004@gmail.com
